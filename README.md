@@ -65,6 +65,7 @@ The following is a compilation of the best resources I have found in my way to l
 # Videos
 * [Greg Tatum](https://www.youtube.com/playlist?list=PLxaZqnd-OQM7Y0lfe7h2cjlQAm5O9_6UL) - 5 videos explaining how to implement lighting from scratch in WebGL.
 * [Steven Wittens](https://www.youtube.com/watch?v=4NkjLWAkYZ8) - Full Stack Fest 2015: The Pixel Factory (Great visuals to gain insights into what's going on with concepts such as UV's, and Rastering)
+* [Audio Visualizer Online](https://audiovisualizeronline.com/) - Browser-local WebGL2 GLSL audio-reactive 3D visualizer and WebCodecs video exporter (zero uploads, plus MIT WebCodecs/Canvas starter).
 
 ## People
 * [Patricio Gonzales Vivo](http://patriciogonzalezvivo.com/) - Main contributor for the magnificent learning site "The book of shaders"
