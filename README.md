@@ -61,6 +61,7 @@ The following is a compilation of the best resources I have found in my way to l
 * [Synthclipse](http://synthclipse.sourceforge.net/index.html) - Synthclipse is a GLSL shader prototyping tool.
 * [GLSLViewer](https://github.com/patriciogonzalezvivo/glslViewer) - Live GLSL coding render for MacOS and Linux.
 * [GLSLScene](https://github.com/jwurzer/glslScene) - Provides an environment for testing and developing GLSL shader programs (Windows).
+* [BlenderAPI Normal Map Generator](https://blenderapi.com/render-glossary/shaders/normal-map-generator) - Browser tool that turns a height map or photo into normal, AO, curvature, and roughness maps (Sobel or Scharr kernel), with an OpenGL/DirectX green-channel toggle and a 12° grazing-light WebGL2 preview for spotting inverted Y and seams.
 
 # Videos
 * [Greg Tatum](https://www.youtube.com/playlist?list=PLxaZqnd-OQM7Y0lfe7h2cjlQAm5O9_6UL) - 5 videos explaining how to implement lighting from scratch in WebGL.
